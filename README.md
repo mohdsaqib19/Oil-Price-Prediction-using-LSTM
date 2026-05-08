@@ -5,3 +5,21 @@ A beginner-friendly Deep Learning project that uses an **LSTM (Long Short-Term M
 Built with **TensorFlow/Keras**, visualized with **Matplotlib**, and deployed as an interactive **Streamlit web app**.
 
 ---
+## 📊 Dataset
+
+The dataset contains historical **Crude Oil prices** with the following columns:
+
+| Column | Description |
+|---|---|
+| `Date` | Trading date |
+| `Open` | Opening price (USD) |
+| `High` | Highest price of the day (USD) |
+| `Low` | Lowest price of the day (USD) |
+| `Close` | Closing price (USD) — **target variable** |
+| `Volume` | Number of contracts traded |
+| `Daily_Return_%` | Percentage return vs previous day |
+| `Intraday_Volatility` | High − Low price range |
+
+> Dataset covers **6,435 trading days** from August 2000 onwards.
+
+---

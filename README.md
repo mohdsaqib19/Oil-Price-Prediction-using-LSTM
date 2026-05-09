@@ -23,3 +23,29 @@ The dataset contains historical **Crude Oil prices** with the following columns:
 > Dataset covers **6,435 trading days** from August 2000 onwards.
 
 ---
+## 🧠 Model Architecture
+
+```
+Input Shape → (60 timesteps × 1 feature)
+        ↓
+  LSTM(64 units, return_sequences=True)
+        ↓
+    Dropout(0.2)
+        ↓
+  LSTM(32 units, return_sequences=False)
+        ↓
+    Dropout(0.2)
+        ↓
+    Dense(1)  →  Predicted Close Price
+```
+
+| Hyperparameter     | Value                    |
+| ------------------ | ------------------------ |
+| Sequence Length    | 60 days                  |
+| Train / Test Split | 80% / 20%                |
+| Loss Function      | Mean Squared Error (MSE) |
+| Optimizer          | Adam                     |
+| Early Stopping     | Patience = 8 epochs      |
+| Epochs (max)       | 50                       |
+
+---
